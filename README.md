@@ -23,7 +23,9 @@ This project is built with Unity and utilizes several key packages and technolog
 
 ## How to Run the Project
 
-**!!!** In the `builds`/`builds.app` files there are already some previously created builds that can be run to test the game - for both macOS and Windows
+**!!!** In the `builds`/`builds.app` files there are already some previously created builds that can be run to test the game:
+*   **For Windows**: Download the whole content of the `builds` folder as a `.zip`, extract, and run the `.exe` file.
+*   **For macOS**: Download `builds.app` and then run it.
 
 
 ### In the Unity Editor
