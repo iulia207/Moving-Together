@@ -11,7 +11,7 @@ This project is built with Unity and utilizes several key packages and technolog
 *   **Networking:** Unity Netcode for GameObjects.
 *   **Input:** Unity's modern Input System package.
 *   **Camera:** Cinemachine.
-*   **Core Gameplay:** Custom C# scripts manage player movement (`PlayerMovement.cs`), the tether mechanic (`TeamTetherManager.cs`), game state (`GameHandler.cs`), and data logging for study purposes (`DataLogger.cs`).
+*   **Core Gameplay:** Custom C# scripts ( in `Assets/Scripts`) manage player movement (`PlayerMovement.cs`), the tether mechanic (`TeamTetherManager.cs`), game state (`GameHandler.cs`), and data logging for study purposes (`DataLogger.cs`).
 *   Some examples of collected logs can be observed in the `BearStudyLogs` folder.
 *   **Art Assets:** The game uses custom 3D models that were realised in Blender.
 
