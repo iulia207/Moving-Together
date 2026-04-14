@@ -1,0 +1,20 @@
+--- RUN SUMMARY ---
+Total Time (seconds),Goal Bush,Goal Reached
+23.05,red,Yes
+
+--- INPUT LOGS ---
+Player,Key,Time Pressed,Duration (s)
+Player_1,W,9.97,0.96
+Player_1,S,11.41,0.78
+Player_1,D,10.22,4.06
+Player_1,S,13.23,1.27
+Player_1,A,14.35,0.84
+Player_1,W,14.64,1.61
+Player_1,A,17.17,0.23
+Player_1,S,16.45,1.12
+Player_1,S,17.81,1.10
+Player_1,W,19.48,1.17
+Player_1,S,20.84,0.81
+Player_1,D,26.93,0.98
+Player_1,A,28.08,2.25
+Player_1,W,22.66,7.99

@@ -1,0 +1,25 @@
+--- RUN SUMMARY ---
+Total Time (seconds),Goal Bush,Goal Reached
+3.71,Force_Quit_Early,No
+
+--- TRAJECTORY LOGS ---
+Player,Timestamp (s),Pos X,Pos Y,Pos Z
+Player_1,0.00,0.00,0.00,8.29
+Player_1,0.20,0.00,0.03,8.29
+Player_1,0.40,0.00,0.03,8.26
+Player_1,0.60,0.02,0.03,8.18
+Player_1,0.80,0.04,0.03,8.09
+Player_1,1.01,0.09,0.03,8.00
+Player_1,1.21,0.14,0.03,7.91
+Player_1,1.41,0.18,0.04,7.82
+Player_1,1.61,0.20,0.04,7.72
+Player_1,1.81,0.23,0.04,7.63
+Player_1,2.01,0.26,0.04,7.53
+Player_1,2.21,0.29,0.04,7.43
+Player_1,2.42,0.31,0.04,7.34
+Player_1,2.62,0.34,0.04,7.24
+Player_1,2.82,0.38,0.04,7.14
+Player_1,3.02,0.42,0.04,7.05
+Player_1,3.22,0.48,0.05,6.97
+Player_1,3.42,0.54,0.05,6.91
+Player_1,3.63,0.60,0.04,6.84
